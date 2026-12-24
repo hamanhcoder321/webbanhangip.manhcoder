@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Đăng Ký | Manh Coder</title>
+    <link rel="icon" type="image/png" href="../assets/images/logo.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <link rel="stylesheet" href="../assets/css/base.css">
+    <link rel="stylesheet" href="../assets/css/layout.css">
+    <link rel="stylesheet" href="../assets/css/auth.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container header__inner">
+            <a href="../index.html" class="header__nav-link">
+                <i class="fa-solid fa-house" aria-hidden="true"></i>
+                <span>Trang Chủ</span>
+            </a>
+            <h1 class="header__page-title">Đăng Ký Tài Khoản</h1>
+            <div class="header__auth">
+                <a href="./login.html" class="header__auth-link header__auth-link--outline">Đăng Nhập</a>
+            </div>
+        </div>
+    </header>
+
+    <main class="auth-main">
+        <section class="auth-card" aria-labelledby="registerHeading">
+            <div class="auth-card__header">
+                <img src="../assets/images/logo.png" alt="Logo Manh Coder" class="auth-card__logo">
+                <h2 class="auth-card__title" id="registerHeading">Đăng Ký</h2>
+                <p class="auth-card__subtitle">Tạo tài khoản mới để mua sắm tại Manh Coder</p>
+            </div>
+
+            <form class="auth-form" id="registerForm" novalidate>
+                <div class="form-field">
+                    <label for="username" class="form-field__label">Tên đăng nhập</label>
+                    <div class="input-group">
+                        <i class="fa-solid fa-user input-group__icon" aria-hidden="true"></i>
+                        <input
+                            type="text"
+                            id="username"
+                            name="username"
+                            class="form-field__input"
+                            placeholder="Nhập tên đăng nhập"
+                            autocomplete="username"
+                            spellcheck="false"
+                            autocorrect="off"
+                            autocapitalize="none"
+                            minlength="3"
+                            enterkeyhint="next"
+                            data-error="reg-username-error"
+                            required
+                        >
+                    </div>
+                    <div id="reg-username-error" class="form-field__error">
+                        Tên đăng nhập cần tối thiểu 3 ký tự.
+                    </div>
+                </div>
+
+                <div class="form-field">
+                    <label for="email" class="form-field__label">Email của bạn</label>
+                    <span id="email-hint" class="form-field__hint">Định dạng: tenban@example.com</span>
+                    <div class="input-group">
+                        <i class="fa-solid fa-envelope input-group__icon" aria-hidden="true"></i>
+                        <input
+                            type="email"
+                            id="email"
+                            name="email"
+                            class="form-field__input"
+                            placeholder="Nhập địa chỉ email"
+                            autocomplete="email"
+                            spellcheck="false"
+                            enterkeyhint="next"
+                            aria-describedby="email-hint"
+                            data-error="reg-email-error"
+                            required
+                        >
+                    </div>
+                    <div id="reg-email-error" class="form-field__error">
+                        Vui lòng nhập địa chỉ email hợp lệ (ví dụ: tenban@example.com).
+                    </div>
+                </div>
+
+                <div class="form-field">
+                    <label for="password" class="form-field__label">Mật khẩu</label>
+                    <span id="password-hint" class="form-field__hint">Tối thiểu 6 ký tự</span>
+                    <div class="input-group">
+                        <i class="fa-solid fa-lock input-group__icon" aria-hidden="true"></i>
+                        <input
+                            type="password"
+                            id="password"
+                            name="password"
+                            class="form-field__input form-field__input--password"
+                            placeholder="Tạo mật khẩu mới"
+                            autocomplete="new-password"
+                            minlength="6"
+                            enterkeyhint="done"
+                            aria-describedby="password-hint"
+                            data-error="reg-password-error"
+                            required
+                        >
+                        <button
+                            type="button"
+                            class="password-toggle"
+                            data-target="password"
+                            aria-label="Hiện mật khẩu"
+                            aria-pressed="false"
+                        >
+                            <i class="fa-regular fa-eye" aria-hidden="true"></i>
+                        </button>
+                    </div>
+                    <div id="reg-password-error" class="form-field__error">
+                        Mật khẩu cần tối thiểu 6 ký tự.
+                    </div>
+                </div>
+
+                <button type="submit" class="btn btn--primary auth-form__submit">Đăng Ký</button>
+            </form>
+
+            <div id="authMessage" class="auth-message" role="status" aria-live="polite"></div>
+
+            <div class="auth-card__footer">
+                Đã có tài khoản? <a href="./login.html">Đăng nhập ngay</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer__bottom">
+            <p>&copy; 2024 Bản Quyền thuộc về cá nhân Hà Văn Mạnh</p>
+        </div>
+    </footer>
+
+    <script defer src="../assets/js/pages/auth.js"></script>
+</body>
+</html>

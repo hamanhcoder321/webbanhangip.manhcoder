@@ -1,0 +1,314 @@
+/* ==========================================================================
+   PRODUCT-DETAIL.CSS — Trang Chi Tiết Sản Phẩm
+   ========================================================================== */
+
+.breadcrumb {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-block-end: 18px;
+    font-size: 0.88rem;
+    color: var(--text-muted);
+}
+
+.breadcrumb a {
+    color: var(--primary-color);
+    font-weight: 500;
+}
+
+.breadcrumb a:hover {
+    text-decoration: underline;
+}
+
+.product-detail-card {
+    background-color: var(--bg-surface);
+    border-radius: var(--radius-lg);
+    border: 1px solid rgba(238, 77, 45, 0.25);
+    box-shadow: var(--shadow-md);
+    padding: 28px;
+    display: grid;
+    grid-template-columns: minmax(260px, 400px) minmax(0, 1fr);
+    gap: 32px;
+    align-items: start;
+}
+
+/* Gallery Column */
+.detail-gallery {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.detail-gallery__frame {
+    position: relative;
+    aspect-ratio: 1 / 1;
+    border-radius: var(--radius-md);
+    border: 1px solid var(--border-color);
+    background-color: #ffffff;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.detail-gallery__img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    transition: transform 0.35s ease;
+}
+
+.detail-gallery__frame:hover .detail-gallery__img {
+    transform: scale(1.05);
+}
+
+.detail-badges {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+}
+
+.detail-badge {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 12px;
+    border-radius: var(--radius-md);
+    background-color: var(--bg-muted);
+    border: 1px solid var(--border-subtle);
+    font-size: 0.82rem;
+    color: var(--text-secondary);
+}
+
+.detail-badge i {
+    color: var(--primary-color);
+    font-size: 1rem;
+}
+
+/* Info Column */
+.detail-info__category {
+    display: inline-block;
+    padding: 4px 10px;
+    border-radius: var(--radius-pill);
+    background-color: var(--primary-light);
+    color: var(--primary-color);
+    font-size: 0.78rem;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.detail-info__title {
+    margin: 0 0 12px;
+    font-size: 1.45rem;
+    font-weight: 700;
+    line-height: 1.35;
+    color: var(--text-primary);
+}
+
+.detail-info__meta {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 14px;
+    font-size: 0.88rem;
+    color: var(--text-muted);
+    margin-bottom: 18px;
+}
+
+.detail-info__stars {
+    color: var(--star-color);
+}
+
+.detail-price-box {
+    display: flex;
+    align-items: baseline;
+    flex-wrap: wrap;
+    gap: 12px;
+    padding: 16px 20px;
+    border-radius: var(--radius-md);
+    background-color: #fafafa;
+    border: 1px solid var(--border-subtle);
+    margin-bottom: 20px;
+}
+
+.detail-price__old {
+    font-size: 1rem;
+    color: var(--text-muted);
+    text-decoration: line-through;
+}
+
+.detail-price__new {
+    font-size: 1.75rem;
+    font-weight: 700;
+    color: var(--primary-color);
+}
+
+.detail-price__discount {
+    padding: 3px 9px;
+    border-radius: var(--radius-sm);
+    background-color: var(--primary-color);
+    color: #ffffff;
+    font-size: 0.8rem;
+    font-weight: 700;
+}
+
+/* Storage Selector */
+.detail-option {
+    margin-bottom: 20px;
+}
+
+.detail-option__label {
+    display: block;
+    font-size: 0.88rem;
+    font-weight: 600;
+    color: var(--text-secondary);
+    margin-bottom: 8px;
+}
+
+.detail-option__list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.detail-option__btn {
+    padding: 8px 16px;
+    border-radius: var(--radius-sm);
+    border: 1px solid var(--border-color);
+    background-color: #ffffff;
+    font-size: 0.88rem;
+    font-weight: 500;
+    transition: all var(--transition-fast);
+}
+
+.detail-option__btn:hover,
+.detail-option__btn.is-active {
+    border-color: var(--primary-color);
+    background-color: var(--primary-light);
+    color: var(--primary-color);
+    font-weight: 600;
+}
+
+/* Actions */
+.detail-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 24px;
+}
+
+.detail-actions .btn {
+    min-block-size: 46px;
+    padding-inline: 24px;
+    font-size: 0.96rem;
+    font-weight: 600;
+}
+
+/* Specs Table */
+.detail-specs {
+    border-top: 1px solid var(--border-color);
+    padding-top: 20px;
+}
+
+.detail-specs__title {
+    margin: 0 0 12px;
+    font-size: 1.05rem;
+    font-weight: 700;
+    color: var(--text-primary);
+}
+
+.specs-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.9rem;
+}
+
+.specs-table tr:nth-child(odd) {
+    background-color: var(--bg-muted);
+}
+
+.specs-table th,
+.specs-table td {
+    padding: 10px 14px;
+    text-align: left;
+    border-bottom: 1px solid var(--border-subtle);
+}
+
+.specs-table th {
+    width: 38%;
+    color: var(--text-secondary);
+    font-weight: 600;
+}
+
+.specs-table td {
+    color: var(--text-primary);
+}
+
+/* Order Dialog */
+.order-dialog__header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 16px 20px;
+    background: var(--primary-gradient);
+    color: #ffffff;
+}
+
+.order-dialog__title {
+    margin: 0;
+    font-size: 1.05rem;
+    font-weight: 700;
+}
+
+.order-dialog__close {
+    color: #ffffff;
+    font-size: 1.2rem;
+    padding: 4px 8px;
+}
+
+.order-dialog__body {
+    padding: 20px;
+    text-align: center;
+}
+
+.order-dialog__icon {
+    font-size: 2.6rem;
+    color: var(--success-color);
+    margin-bottom: 10px;
+}
+
+.order-dialog__body p {
+    margin: 6px 0;
+    color: var(--text-secondary);
+}
+
+.order-dialog__actions {
+    padding: 0 20px 20px;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+@media (max-width: 820px) {
+    .product-detail-card {
+        grid-template-columns: 1fr;
+        padding: 18px;
+        gap: 22px;
+    }
+
+    .detail-gallery__frame {
+        max-inline-size: 360px;
+        margin-inline: auto;
+        width: 100%;
+    }
+
+    .detail-info__title {
+        font-size: 1.25rem;
+    }
+
+    .detail-price__new {
+        font-size: 1.45rem;
+    }
+}
